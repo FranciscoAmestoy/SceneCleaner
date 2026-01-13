@@ -1,0 +1,3 @@
+D:/Archivos/Documentos/SceneCleaner/build/CMakeFiles/scene-cleaner.dir
+D:/Archivos/Documentos/SceneCleaner/build/CMakeFiles/ALL_BUILD.dir
+D:/Archivos/Documentos/SceneCleaner/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,10 @@
+^D:\ARCHIVOS\DOCUMENTOS\SCENECLEANER\BUILD\CMAKEFILES\3A6444C929BF0D83378CEF8D59026A01\GENERATE.STAMP.RULE
+setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SD:/Archivos/Documentos/SceneCleaner -BD:/Archivos/Documentos/SceneCleaner/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Archivos/Documentos/SceneCleaner/build/scene-cleaner.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
